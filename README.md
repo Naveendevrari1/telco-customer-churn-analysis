@@ -35,3 +35,6 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter, then run
 
 ## Limitations
 One quarter and one state only. Offer and support effects may be mixed with tenure and contract type. The model treats everyone not churned as staying, including 454 who had just joined.
+
+
+![Churn overview](churn_overview.png)
